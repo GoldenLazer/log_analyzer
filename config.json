@@ -1,0 +1,10 @@
+{
+    "ssh": {
+        "brute_force_threshold": 3
+    },
+    "sudo": {
+        "failure_threshold": 3
+    },
+    "log_file": "/var/log/auth.log",
+    "alert_log": "logs/alerts.log"
+}
